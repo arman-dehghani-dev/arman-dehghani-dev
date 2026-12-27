@@ -1,29 +1,44 @@
-<div align="center">
+ <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2500&pause=900&color=FFFFFF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Arman;Frontend+Developer;Turning+Ideas+Into+Web+Experiences" />
+<a href="https://github.com/arman-dehghani-dev">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2500&pause=800&color=FFFFFF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Arman+Dehghani;Frontend+Developer;Building+Modern+Web+Experiences" alt="Typing animation" />
+</a>
 
-<img src="https://capsule-render.vercel.app/api?type=blur&color=0d1117&height=20" />
+<br/>
 
 **React · JavaScript · HTML · CSS**
 
-<br/>
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,git,github&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,git,github&theme=dark" alt="Tech stack" />
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=arman-dehghani-dev&show_icons=true&theme=github_dark&hide_border=true&hide_title=true" />
+<a href="https://armandehghani.ir/">Portfolio</a> ·
+<a href="https://github.com/arman-dehghani-dev?tab=repositories">Projects</a>
+
+</div>
+
+---
+
+### Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/arman-dehghani-dev/arman-dehghani-dev/output/github-snake-dark.svg" alt="Contribution Snake" />
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=arman-dehghani-dev&show_icons=true&theme=github_dark&hide_border=true&hide_title=true" alt="GitHub Stats" />
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=arman-dehghani-dev&theme=github-dark-blue&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arman-dehghani-dev&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/arman-dehghani-dev/arman-dehghani-dev/output/snake.svg" alt="Contribution Snake" />
-
-<br/>
-
-**Let's build something great.**
+**<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=1000&color=8B949E&center=true&vCenter=true&width=400&lines=Keep+Learning.;Keep+Building.;Keep+Growing." alt="Footer animation" />**
 
 </div>
