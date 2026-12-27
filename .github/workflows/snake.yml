@@ -1,4 +1,4 @@
-name: Generate snake animation
+name: Generate profile animations
 
 on:
   schedule:
@@ -11,15 +11,21 @@ permissions:
   contents: write
 
 jobs:
-  snake:
+  build:
     runs-on: ubuntu-latest
     steps:
+      - uses: yoshi389111/github-profile-3d-contrib@0.7.1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg
-            dist/snake-dark.svg?palette=github-dark
+            dist/snake-dark.svg?palette=github-dark&color_snake=#58a6ff&color_dots=#161b22,#0e2a47,#164b7e,#1f6feb,#58a6ff
+
+      - run: cp profile-3d-contrib/profile-night-view.svg dist/3d.svg
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
