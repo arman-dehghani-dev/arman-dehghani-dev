@@ -25,6 +25,8 @@
 ## 📊 Activity
 
 <div align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/arman-dehghani-dev/arman-dehghani-dev/output/3d.svg" alt="3D contribution graph" />
+  <br />
   <img src="https://raw.githubusercontent.com/arman-dehghani-dev/arman-dehghani-dev/output/snake-dark.svg" alt="Contribution snake animation" />
 </div>
 
