@@ -1,44 +1,33 @@
- <div align="center">
-
-<a href="https://github.com/arman-dehghani-dev">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2500&pause=800&color=FFFFFF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Arman+Dehghani;Frontend+Developer;Building+Modern+Web+Experiences" alt="Typing animation" />
-</a>
-
-<br/>
-
-**React · JavaScript · HTML · CSS**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,git,github&theme=dark" alt="Tech stack" />
-
-<br/>
-
-<a href="https://armandehghani.ir/">Portfolio</a> ·
-<a href="https://github.com/arman-dehghani-dev?tab=repositories">Projects</a>
-
-</div>
-
----
-
-### Contribution Activity
-
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/arman-dehghani-dev/arman-dehghani-dev/output/github-snake-dark.svg" alt="Contribution Snake" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=200&section=header&text=Hi,%20I'm%20Arman&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Hi, I'm Arman" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=800&color=58A6FF&center=true&vCenter=true&width=600&lines=Front-End+Developer+%26+React+Learner;Goal%3A+Full-Stack+Developer+%F0%9F%9A%80;Learning+by+building+real+projects" alt="Typing animation" />
 
 </div>
 
----
+## 👨‍💻 About Me
+
+- 🌱 Building with **HTML, CSS, JavaScript** and **React**
+- ⚛️ Currently building a React website
+- 🎯 My goal: becoming a **Full-Stack Developer**
+
+## 🛠️ Skills
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=arman-dehghani-dev&show_icons=true&theme=github_dark&hide_border=true&hide_title=true" alt="GitHub Stats" />
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arman-dehghani-dev&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
-
-<br/>
-
-**<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=1000&color=8B949E&center=true&vCenter=true&width=400&lines=Keep+Learning.;Keep+Building.;Keep+Growing." alt="Footer animation" />**
-
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,git,github,vscode&theme=dark" alt="HTML, CSS, JavaScript, React, Bootstrap, Git, GitHub, VS Code" />
 </div>
+
+## ⭐ My Project
+
+**[🔗 Live Demo](PROJECT_LINK)** · **[💻 Source Code](REPO_LINK)**
+
+## 📊 Activity
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=USERNAME&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
+  <br /><br />
+  <img src="https://raw.githubusercontent.com/USERNAME/USERNAME/output/snake-dark.svg" alt="Contribution snake animation" />
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=100&section=footer" alt="" />
