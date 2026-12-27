@@ -1,56 +1,29 @@
-# <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=FFFFFF&center=false&vCenter=true&width=500&lines=Hi%2C+I'm+Arman+Dehghani;Frontend+Developer;Building+Modern+Web+Experiences" alt="Typing SVG" />
+<div align="center">
 
-### Frontend Developer | Computer Engineering Student
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2500&pause=900&color=FFFFFF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Arman;Frontend+Developer;Turning+Ideas+Into+Web+Experiences" />
 
-I enjoy building modern, responsive, and user-friendly web applications.
+<img src="https://capsule-render.vercel.app/api?type=blur&color=0d1117&height=20" />
 
----
+**React · JavaScript · HTML · CSS**
 
-## About Me
+<br/>
 
-- Computer Engineering student
-- Focused on Frontend Development
-- Currently learning React and modern JavaScript
-- Interested in clean UI, responsive design, and practical web applications
-- Always learning and building something new
+<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,git,github&theme=dark" />
 
-## Tech Stack
+<br/>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,wordpress,git,github,vscode&theme=dark" />
-</p>
+<img src="https://github-readme-stats.vercel.app/api?username=arman-dehghani-dev&show_icons=true&theme=github_dark&hide_border=true&hide_title=true" />
 
-## Featured Projects
+<br/>
 
-### Weather App
-A responsive weather application built with React and Open-Meteo API.
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=arman-dehghani-dev&theme=github-dark-blue&hide_border=true" />
 
-[Live Demo](https://arman-dehghani-dev.github.io/weather-app/) · [Source Code](https://github.com/arman-dehghani-dev/weather-app)
+<br/>
 
-### Personal Portfolio
-A personal portfolio website built with HTML, CSS, JavaScript, and Bootstrap.
+<img src="https://raw.githubusercontent.com/arman-dehghani-dev/arman-dehghani-dev/output/snake.svg" alt="Contribution Snake" />
 
-[Visit Website](https://armandehghani.ir/) · [Source Code](https://github.com/arman-dehghani-dev/armandehghani)
+<br/>
 
----
+**Let's build something great.**
 
-## GitHub Stats
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=arman-dehghani-dev&show_icons=true&theme=github_dark&hide_border=true&count_private=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arman-dehghani-dev&layout=compact&theme=github_dark&hide_border=true" height="165" />
-</p>
-
----
-
-## Contribution Activity
-
-<p>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=arman-dehghani-dev&theme=github-dark-blue&hide_border=true" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&color=0:0d1117,100:161b22&height=80&section=footer&text=Keep%20Building%20%7C%20Keep%20Learning&fontColor=8b949e&fontSize=18" />
-</p>
+</div>
