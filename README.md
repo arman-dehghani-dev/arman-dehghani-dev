@@ -20,14 +20,14 @@
 
 ## ⭐ My Project
 
-**[🔗 Live Demo]([PROJECT_LINK](https://arman-dehghani-dev.github.io/armandehghani/))** · 
+**[🔗 Live Demo](https://arman-dehghani-dev.github.io/armandehghani/)** · **[💻 Source Code](https://github.com/arman-dehghani-dev/armandehghani)**
 
 ## 📊 Activity
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=USERNAME&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=arman-dehghani-dev&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
   <br /><br />
-  <img src="https://raw.githubusercontent.com/USERNAME/USERNAME/output/snake-dark.svg" alt="Contribution snake animation" />
+  <img src="https://raw.githubusercontent.com/arman-dehghani-dev/arman-dehghani-dev/output/snake-dark.svg" alt="Contribution snake animation" />
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=100&section=footer" alt="" />
