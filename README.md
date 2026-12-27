@@ -25,7 +25,7 @@
 ## 📊 Activity
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=arman-dehghani-dev&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=arman-dehghani-dev&theme=github-dark&hide_border=true" alt="GitHub activity graph" />
   <br /><br />
   <img src="https://raw.githubusercontent.com/arman-dehghani-dev/arman-dehghani-dev/output/snake-dark.svg" alt="Contribution snake animation" />
 </div>
